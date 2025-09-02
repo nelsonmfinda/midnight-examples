@@ -2,7 +2,7 @@
   "name": "ui-pages",
   "version": "0.1.0",
   "private": true,
-  "scripts": {    
+  "scripts": {
     "copy-token-keys": "mkdir -p ./public/midnight/token/keys && mkdir -p ./public/midnight/token/zkir && cp -r ../token-contract/dist/managed/token/keys/* ./public/midnight/token/keys && cp -r ../token-contract/dist/managed/token/zkir/* ./public/midnight/token/zkir",
     "copy-auction-keys": "mkdir -p ./public/midnight/auction/keys && mkdir -p ./public/midnight/auction/zkir && cp -r ../auction-contract/dist/managed/auction/keys/* ./public/midnight/auction/keys && cp -r ../auction-contract/dist/managed/auction/zkir/* ./public/midnight/auction/zkir",
     "dev": "yarn copy-token-keys && yarn copy-auction-keys && bash ./start-database.sh && next dev",
